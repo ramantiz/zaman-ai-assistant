@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Al-Rajhi Savings Account",
+    "profitRate": "2.5%",
+    "type": "Savings",
+    "isShariaCompliant": true,
+    "description": "Halal savings account with competitive profit rates",
+    "minimumBalance": 1000,
+    "features": ["No monthly fees", "Online banking", "ATM access"]
+  },
+  {
+    "id": 2,
+    "name": "Emirates NBD Home Finance",
+    "profitRate": "3.2%",
+    "type": "Home Finance",
+    "isShariaCompliant": true,
+    "description": "Sharia-compliant home financing solution",
+    "minimumBalance": 50000,
+    "features": ["Flexible payment terms", "No hidden fees", "Quick approval"]
+  },
+  {
+    "id": 3,
+    "name": "ADCB Islamic Investment Fund",
+    "profitRate": "4.1%",
+    "type": "Investment",
+    "isShariaCompliant": true,
+    "description": "Halal investment fund with diversified portfolio",
+    "minimumBalance": 10000,
+    "features": [
+      "Professional management",
+      "Diversified portfolio",
+      "Regular updates"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "FAB Islamic Credit Card",
+    "profitRate": "0%",
+    "type": "Credit Card",
+    "isShariaCompliant": true,
+    "description": "Sharia-compliant credit card with cashback rewards",
+    "minimumBalance": 0,
+    "features": ["Cashback rewards", "No annual fee", "Travel insurance"]
+  },
+  {
+    "id": 5,
+    "name": "DIB Sukuk Investment",
+    "profitRate": "3.8%",
+    "type": "Sukuk",
+    "isShariaCompliant": true,
+    "description": "Islamic bond investment with fixed returns",
+    "minimumBalance": 25000,
+    "features": ["Fixed returns", "Government backing", "Liquidity options"]
+  }
+]

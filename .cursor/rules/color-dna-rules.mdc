@@ -1,0 +1,16 @@
+---
+alwaysApply: true
+---
+The frontend must follow **Zaman Color DNA** and design principles:
+
+🎨 ZAMAN COLOR DNA
+- Zaman Persian Green: #2D9A86 → the digital, technological base. Use as primary background or navigation color.
+- Zaman Solar: #EEFE6D → the human accent. Use for highlights, CTAs, or important interactive elements.
+- Zaman Cloud: white / near-white → represents honesty, clarity, and transparency. Use for clean content areas and contrast.
+
+⚖️ Brand Rules
+- Always use the triad together, never individually.
+- Persian Green = stable foundation, Solar = warmth/action, Cloud = openness.
+- The interface must feel modern, clear, trustworthy, and human-centered.
+- Combine minimal white space, soft shadows, rounded corners (rounded-2xl), and light motion.
+- Typography: Inter or system font, balanced and accessible.

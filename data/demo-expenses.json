@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2024-01-15",
+    "amount": 45.5,
+    "category": "Food & Dining",
+    "description": "Lunch at restaurant"
+  },
+  {
+    "date": "2024-01-16",
+    "amount": 23.75,
+    "category": "Transportation",
+    "description": "Bus fare"
+  },
+  {
+    "date": "2024-01-17",
+    "amount": 120.0,
+    "category": "Shopping",
+    "description": "Clothing purchase"
+  },
+  {
+    "date": "2024-01-18",
+    "amount": 85.3,
+    "category": "Food & Dining",
+    "description": "Grocery shopping"
+  },
+  {
+    "date": "2024-01-19",
+    "amount": 15.0,
+    "category": "Entertainment",
+    "description": "Movie ticket"
+  },
+  {
+    "date": "2024-01-20",
+    "amount": 200.0,
+    "category": "Bills & Utilities",
+    "description": "Electricity bill"
+  },
+  {
+    "date": "2024-01-21",
+    "amount": 67.25,
+    "category": "Food & Dining",
+    "description": "Dinner with friends"
+  },
+  {
+    "date": "2024-01-22",
+    "amount": 12.5,
+    "category": "Transportation",
+    "description": "Taxi ride"
+  },
+  {
+    "date": "2024-01-23",
+    "amount": 350.0,
+    "category": "Healthcare",
+    "description": "Doctor visit"
+  },
+  {
+    "date": "2024-01-24",
+    "amount": 89.99,
+    "category": "Shopping",
+    "description": "Electronics"
+  }
+]
