@@ -39,15 +39,12 @@ export function Navigation() {
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
-            <div className="h-8 w-8 rounded-full bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-sm">
-                Z
-              </span>
-            </div>
-            <span className="font-bold text-xl bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-              Zaman AI Assistant
-            </span>
+          <Link href="/" className="flex items-center">
+            <img
+              src="/zaman.svg"
+              alt="Zaman AI Assistant"
+              className="h-10 w-auto"
+            />
           </Link>
 
           {/* Desktop Navigation */}

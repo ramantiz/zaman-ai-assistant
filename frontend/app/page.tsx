@@ -77,9 +77,13 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="text-center space-y-8">
         <div className="space-y-4">
-          <h1 className="text-4xl font-bold tracking-tight sm:text-6xl bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-            Zaman AI Assistant
-          </h1>
+          <div className="flex justify-center">
+            <img
+              src="/zaman.svg"
+              alt="Zaman AI Assistant"
+              className="h-16 sm:h-20 w-auto"
+            />
+          </div>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
             Your intelligent companion for Islamic banking, financial planning,
             and Sharia-compliant investment guidance.
@@ -219,8 +223,8 @@ export default function HomePage() {
             Ready to Transform Your Financial Journey?
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Join thousands of Muslims who are already using Zaman AI Assistant
-            to achieve their financial goals with confidence and peace of mind.
+            Join thousands of Muslims who are already using our platform to
+            achieve their financial goals with confidence and peace of mind.
           </p>
         </div>
 
