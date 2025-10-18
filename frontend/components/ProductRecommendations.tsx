@@ -340,3 +340,4 @@ const ProductRecommendations: React.FC = () => {
 };
 
 export default ProductRecommendations;
+
