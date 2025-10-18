@@ -1,0 +1,90 @@
+=====================================
+ZAMAN AI BANKING ASSISTANT
+HOW TO RUN - QUICK REFERENCE
+=====================================
+
+Prerequisites: Make sure .env file exists with your OpenAI API key
+
+=====================================
+TERMINAL 1: BACKEND
+=====================================
+
+cd C:\Users\User\Desktop\Hackathon
+python -m uvicorn apps.api.main:app --reload --host 0.0.0.0 --port 8000
+
+Expected output:
+  INFO:     Uvicorn running on http://0.0.0.0:8000
+  INFO:     Application startup complete.
+
+Backend URL: http://localhost:8000
+API Docs:    http://localhost:8000/docs
+
+=====================================
+TERMINAL 2: FRONTEND
+=====================================
+
+cd C:\Users\User\Desktop\Hackathon\apps\web
+npm run dev
+
+Expected output:
+  - Local:        http://localhost:3000
+  - Network:      http://192.168.x.x:3000
+  Ready in X ms
+
+Frontend URL: http://localhost:3000
+
+=====================================
+WHAT TO OPEN IN BROWSER
+=====================================
+
+Main App:     http://localhost:3000
+API Docs:     http://localhost:8000/docs
+Health Check: http://localhost:8000/health
+
+=====================================
+TEST THE APP
+=====================================
+
+Try these prompts in the chat:
+
+1. "I want to save 2 million KZT in 12 months"
+2. "What is Murabaha?"
+3. "Analyze my spending patterns"
+4. "Show me Islamic banking products"
+5. "Help me build better saving habits"
+
+=====================================
+STOP THE SERVERS
+=====================================
+
+Backend:  Press Ctrl+C in Terminal 1
+Frontend: Press Ctrl+C in Terminal 2
+
+=====================================
+TROUBLESHOOTING
+=====================================
+
+If backend won't start:
+- Check .env file exists with OPENAI_API_KEY
+- Check PostgreSQL is running
+- Run: python test_api.py
+
+If frontend won't start:
+- cd apps/web
+- npm install
+- npm run dev
+
+If port already in use:
+- Backend: Change API_PORT in .env
+- Frontend: Next.js will auto-increment port
+
+=====================================
+DEMO USER CREDENTIALS
+=====================================
+
+User ID: 00000000-0000-0000-0000-000000000001
+Email:   demo@zamanbank.kz
+Name:    Demo User
+
+=====================================
+

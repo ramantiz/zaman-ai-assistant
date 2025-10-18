@@ -1,0 +1,18 @@
+{
+  "name": "zaman-assistant",
+  "version": "1.0.0",
+  "description": "Zaman AI Banking Assistant",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspace=apps/web",
+    "start": "npm run start --workspace=apps/web"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
+

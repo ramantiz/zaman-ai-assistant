@@ -1,0 +1,123 @@
+[
+  {
+    "term": "Murabaha",
+    "definition": "A cost-plus-profit sale where the seller discloses the original cost and adds an agreed profit margin. The bank purchases an asset and sells it to the customer at cost plus markup.",
+    "category": "financing",
+    "examples": "Used for auto financing, equipment purchase, home appliances. Example: Bank buys car for 5M KZT, sells to customer for 5.5M KZT payable over 2 years."
+  },
+  {
+    "term": "Musharaka",
+    "definition": "A partnership contract where two or more parties contribute capital to a business venture. Profits and losses are shared according to agreed ratios.",
+    "category": "investment",
+    "examples": "Business financing, real estate investment, joint ventures. Both bank and customer invest capital and share profits 60/40 or other agreed ratio."
+  },
+  {
+    "term": "Mudaraba",
+    "definition": "A profit-sharing partnership where one party provides capital (rabb al-maal) and the other provides expertise and management (mudarib). Profits are shared per agreed ratio, losses borne by capital provider.",
+    "category": "investment",
+    "examples": "Investment accounts, business startups, fund management. Bank provides 10M KZT capital, entrepreneur manages business, profits split 70/30."
+  },
+  {
+    "term": "Ijara",
+    "definition": "An Islamic lease agreement where the lessor retains ownership while the lessee uses the asset for rent. Can include option to purchase (Ijara Muntahia Bittamleek).",
+    "category": "financing",
+    "examples": "Car leasing, equipment rental, property lease-to-own. Bank owns car, customer pays monthly rent with option to buy at end of term."
+  },
+  {
+    "term": "Sukuk",
+    "definition": "Islamic bonds or certificates representing ownership in underlying assets. Returns come from asset performance, not interest. Often called Islamic bonds.",
+    "category": "investment",
+    "examples": "Government Sukuk, corporate Sukuk, real estate Sukuk. Investor owns share of toll road, receives portion of toll revenue."
+  },
+  {
+    "term": "Takaful",
+    "definition": "Islamic insurance based on mutual cooperation and donation. Participants contribute to a common pool, claims paid from pool, surplus distributed or donated.",
+    "category": "insurance",
+    "examples": "Family takaful (life insurance), health takaful, property takaful. Community pool covers medical emergencies for all participants."
+  },
+  {
+    "term": "Riba",
+    "definition": "Interest or usury, strictly prohibited in Islam. Any predetermined guaranteed return on loans. Considered exploitative and economically harmful.",
+    "category": "prohibition",
+    "examples": "Bank interest, credit card interest, payday loans. All forms of lending money for guaranteed profit are riba and haram."
+  },
+  {
+    "term": "Gharar",
+    "definition": "Excessive uncertainty or ambiguity in contracts. Transactions with unclear terms or unknown outcomes. Prohibited to protect both parties from deception.",
+    "category": "prohibition",
+    "examples": "Selling unborn calf, insurance without clear terms, speculative derivatives. Contracts must have clear, known terms."
+  },
+  {
+    "term": "Maisir",
+    "definition": "Gambling or games of chance. Any transaction where gain is based on chance rather than productive effort. Prohibited in Islamic finance.",
+    "category": "prohibition",
+    "examples": "Casino gambling, lottery tickets, speculative trading. Wealth must come from work or legitimate business, not chance."
+  },
+  {
+    "term": "Istisna",
+    "definition": "A contract for manufacturing or construction where buyer orders goods to be manufactured. Payment can be in installments as work progresses.",
+    "category": "financing",
+    "examples": "Home construction, ship building, custom manufacturing. Customer orders house, pays in stages as construction completes."
+  },
+  {
+    "term": "Salam",
+    "definition": "A forward purchase contract where payment is made upfront for future delivery of goods. Used primarily in agriculture and commodities.",
+    "category": "financing",
+    "examples": "Agricultural financing, commodity trading. Farmer receives payment now, delivers wheat harvest in 6 months."
+  },
+  {
+    "term": "Wadiah",
+    "definition": "A safekeeping or custody contract. Bank acts as custodian of funds, guarantees principal. May give hibah (gift) as bonus but not obligated.",
+    "category": "banking",
+    "examples": "Current accounts, checking accounts. Customer deposits money for safekeeping, bank may voluntarily give small bonus."
+  },
+  {
+    "term": "Qard Hasan",
+    "definition": "A benevolent interest-free loan given for welfare purposes. Borrower returns only the principal amount. No profit for lender.",
+    "category": "financing",
+    "examples": "Emergency loans, student assistance, disaster relief. Mosque gives 100K KZT loan, borrower repays 100K with no interest."
+  },
+  {
+    "term": "Zakat",
+    "definition": "Obligatory annual charity, one of the five pillars of Islam. 2.5% of wealth (above nisab threshold) paid to specific categories of recipients.",
+    "category": "obligation",
+    "examples": "If you have 1M KZT in savings for one year, pay 25K KZT to poor, needy, or other 8 categories specified in Quran 9:60."
+  },
+  {
+    "term": "Sadaqah",
+    "definition": "Voluntary charity given at any time for any amount. Highly encouraged in Islam. No minimum amount or specific timing.",
+    "category": "charity",
+    "examples": "Donating to orphanage, helping neighbor, giving food to poor. Any act of generosity or kindness."
+  },
+  {
+    "term": "Halal",
+    "definition": "Permissible or lawful according to Islamic law. In finance, refers to Shariah-compliant transactions and investments.",
+    "category": "shariah",
+    "examples": "Profit from halal business, trade in permissible goods, Islamic banking products, ethical investments."
+  },
+  {
+    "term": "Haram",
+    "definition": "Forbidden or unlawful according to Islamic law. In finance, includes interest (riba), gambling, alcohol, pork, and unethical businesses.",
+    "category": "shariah",
+    "examples": "Interest-based loans, investing in alcohol companies, casino stocks, weapons manufacturing, pork industry."
+  },
+  {
+    "term": "Shariah",
+    "definition": "Islamic law derived from Quran and Sunnah. In banking, refers to principles governing permissible financial transactions.",
+    "category": "shariah",
+    "examples": "Shariah-compliant products, Shariah board oversight, Shariah audit. All Islamic banking must follow Shariah principles."
+  },
+  {
+    "term": "Nisab",
+    "definition": "The minimum threshold of wealth at which Zakat becomes obligatory. Equivalent to 85 grams of gold or 595 grams of silver.",
+    "category": "zakat",
+    "examples": "If 1 gram gold = 25,000 KZT, nisab = 2,125,000 KZT. Wealth above this held for one year requires Zakat."
+  },
+  {
+    "term": "Hibah",
+    "definition": "A gift given voluntarily without expectation of return. In Islamic banking, used for bonuses on Wadiah accounts.",
+    "category": "banking",
+    "examples": "Bank gives discretionary bonus to current account holders. Not guaranteed, purely voluntary gift."
+  }
+]
+

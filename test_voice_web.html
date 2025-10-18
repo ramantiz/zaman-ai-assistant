@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Test - Zaman AI Banking Assistant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .test-section h3 {
+            color: #34495e;
+            margin-top: 0;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        button:disabled {
+            background-color: #bdc3c7;
+            cursor: not-allowed;
+        }
+        .result {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #ecf0f1;
+            border-radius: 5px;
+            min-height: 50px;
+        }
+        .success {
+            background-color: #d5f4e6;
+            border-left: 4px solid #27ae60;
+        }
+        .error {
+            background-color: #fadbd8;
+            border-left: 4px solid #e74c3c;
+        }
+        input[type="file"] {
+            margin: 10px 0;
+        }
+        textarea {
+            width: 100%;
+            height: 100px;
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎤 Voice Test - Zaman AI Banking Assistant</h1>
+        
+        <!-- Voice Transcription Test -->
+        <div class="test-section">
+            <h3>1. Voice Transcription (Speech-to-Text)</h3>
+            <p>Upload an audio file to test voice transcription using OpenAI Whisper:</p>
+            <input type="file" id="audioFile" accept="audio/*">
+            <button onclick="testTranscription()">Transcribe Audio</button>
+            <div id="transcriptionResult" class="result"></div>
+        </div>
+
+        <!-- Voice Synthesis Test -->
+        <div class="test-section">
+            <h3>2. Voice Synthesis (Text-to-Speech)</h3>
+            <p>Enter text to test voice synthesis (currently placeholder):</p>
+            <textarea id="synthesisText" placeholder="Enter text to synthesize...">Hello, this is a test of the voice synthesis system.</textarea>
+            <button onclick="testSynthesis()">Synthesize Text</button>
+            <div id="synthesisResult" class="result"></div>
+        </div>
+
+        <!-- Chat Integration Test -->
+        <div class="test-section">
+            <h3>3. Chat with Voice Integration</h3>
+            <p>Test the full chat system with voice input:</p>
+            <input type="file" id="chatAudioFile" accept="audio/*">
+            <button onclick="testChatWithVoice()">Send Voice Message to AI</button>
+            <div id="chatResult" class="result"></div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:8000';
+
+        async function testTranscription() {
+            const fileInput = document.getElementById('audioFile');
+            const resultDiv = document.getElementById('transcriptionResult');
+            
+            if (!fileInput.files[0]) {
+                resultDiv.innerHTML = '<div class="error">Please select an audio file first.</div>';
+                return;
+            }
+
+            resultDiv.innerHTML = '<div>Transcribing audio...</div>';
+
+            try {
+                const formData = new FormData();
+                formData.append('file', fileInput.files[0]);
+
+                const response = await fetch(`${API_BASE}/api/voice_transcribe`, {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    resultDiv.innerHTML = `
+                        <div class="success">
+                            <strong>Transcription Successful!</strong><br>
+                            <strong>Text:</strong> ${result.text}<br>
+                            <strong>Confidence:</strong> ${result.confidence || 'N/A'}
+                        </div>
+                    `;
+                } else {
+                    resultDiv.innerHTML = `<div class="error">Error: ${result.detail}</div>`;
+                }
+            } catch (error) {
+                resultDiv.innerHTML = `<div class="error">Error: ${error.message}</div>`;
+            }
+        }
+
+        async function testSynthesis() {
+            const textInput = document.getElementById('synthesisText');
+            const resultDiv = document.getElementById('synthesisResult');
+            
+            if (!textInput.value.trim()) {
+                resultDiv.innerHTML = '<div class="error">Please enter some text first.</div>';
+                return;
+            }
+
+            resultDiv.innerHTML = '<div>Synthesizing text...</div>';
+
+            try {
+                const formData = new FormData();
+                formData.append('text', textInput.value);
+
+                const response = await fetch(`${API_BASE}/api/voice_synthesize`, {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    resultDiv.innerHTML = `
+                        <div class="success">
+                            <strong>Synthesis Response:</strong><br>
+                            <strong>Message:</strong> ${result.message}<br>
+                            <strong>Text:</strong> ${result.text}
+                        </div>
+                    `;
+                } else {
+                    resultDiv.innerHTML = `<div class="error">Error: ${result.detail}</div>`;
+                }
+            } catch (error) {
+                resultDiv.innerHTML = `<div class="error">Error: ${error.message}</div>`;
+            }
+        }
+
+        async function testChatWithVoice() {
+            const fileInput = document.getElementById('chatAudioFile');
+            const resultDiv = document.getElementById('chatResult');
+            
+            if (!fileInput.files[0]) {
+                resultDiv.innerHTML = '<div class="error">Please select an audio file first.</div>';
+                return;
+            }
+
+            resultDiv.innerHTML = '<div>Processing voice message...</div>';
+
+            try {
+                // First, transcribe the audio
+                const formData = new FormData();
+                formData.append('file', fileInput.files[0]);
+
+                const transcriptionResponse = await fetch(`${API_BASE}/api/voice_transcribe`, {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const transcriptionResult = await transcriptionResponse.json();
+
+                if (!transcriptionResponse.ok) {
+                    resultDiv.innerHTML = `<div class="error">Transcription Error: ${transcriptionResult.detail}</div>`;
+                    return;
+                }
+
+                // Then send the transcribed text to chat
+                const chatResponse = await fetch(`${API_BASE}/api/chat`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        user_id: '00000000-0000-0000-0000-000000000001',
+                        message: transcriptionResult.text,
+                        session_id: 'voice-test-session'
+                    })
+                });
+
+                const chatResult = await chatResponse.json();
+
+                if (chatResponse.ok) {
+                    resultDiv.innerHTML = `
+                        <div class="success">
+                            <strong>Voice Chat Successful!</strong><br>
+                            <strong>Transcribed Text:</strong> ${transcriptionResult.text}<br>
+                            <strong>AI Response:</strong> ${chatResult.message}<br>
+                            <strong>Agent:</strong> ${chatResult.agent}
+                        </div>
+                    `;
+                } else {
+                    resultDiv.innerHTML = `<div class="error">Chat Error: ${chatResult.detail}</div>`;
+                }
+            } catch (error) {
+                resultDiv.innerHTML = `<div class="error">Error: ${error.message}</div>`;
+            }
+        }
+    </script>
+</body>
+</html>

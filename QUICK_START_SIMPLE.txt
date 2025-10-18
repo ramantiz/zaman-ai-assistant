@@ -1,0 +1,94 @@
+=====================================
+ZAMAN AI BANKING ASSISTANT
+SIMPLIFIED SETUP - READY TO GO!
+=====================================
+
+ALL CODE UPDATED! ✓
+
+Now you can use your OpenAI API key directly.
+NeuralDeep configuration is kept as comments for later.
+
+=====================================
+STEP 1: CREATE .ENV FILE
+=====================================
+
+Create a file named ".env" in this folder with:
+
+OPENAI_API_KEY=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
+LLM_MODEL=gpt-4o-mini
+EMBED_MODEL=text-embedding-3-small
+POSTGRES_URL=postgresql+psycopg2://postgres:zaman123@localhost:5432/zaman
+API_PORT=8000
+WEB_PORT=3000
+ENVIRONMENT=development
+
+# For later when you get NeuralDeep access:
+# NEURALDEEP_API_KEY=sk-xxxx
+# NEURALDEEP_BASE_URL=https://openai-hub.neuraldeep.tech
+
+=====================================
+STEP 2: SETUP DATABASE
+=====================================
+
+python db/init_db.py
+
+=====================================
+STEP 3: RUN BACKEND
+=====================================
+
+python -m uvicorn apps.api.main:app --reload
+
+(Runs at http://localhost:8000)
+
+=====================================
+STEP 4: RUN FRONTEND (NEW TERMINAL)
+=====================================
+
+cd apps/web
+npm run dev
+
+(Runs at http://localhost:3000)
+
+=====================================
+STEP 5: OPEN IN BROWSER
+=====================================
+
+http://localhost:3000
+
+=====================================
+WHAT WAS CHANGED?
+=====================================
+
+✓ All 6 agent files updated
+✓ Now checks OPENAI_API_KEY first
+✓ Falls back to NEURALDEEP_API_KEY if set
+✓ Uses base_url only if provided
+✓ Fully backwards compatible
+
+Files modified:
+- services/orchestrator/agents/planner.py
+- services/orchestrator/agents/analyzer.py
+- services/orchestrator/agents/recommender.py
+- services/orchestrator/agents/coach.py
+- services/orchestrator/agents/explainer.py
+- services/orchestrator/agent.py
+
+=====================================
+TO SWITCH TO NEURALDEEP LATER:
+=====================================
+
+In .env file:
+
+# Comment out OpenAI:
+# OPENAI_API_KEY=...
+
+# Uncomment NeuralDeep:
+NEURALDEEP_API_KEY=sk-your-neuraldeep-key
+NEURALDEEP_BASE_URL=https://openai-hub.neuraldeep.tech
+
+The code automatically detects which one to use!
+
+=====================================
+READY TO GO! 🚀
+=====================================
+

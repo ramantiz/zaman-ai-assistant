@@ -1,0 +1,37 @@
+[tool.poetry]
+name = "zaman-assistant"
+version = "1.0.0"
+description = "Zaman AI Banking Assistant for HackNU 2025"
+authors = ["Team Zaman"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115.0"
+uvicorn = {extras = ["standard"], version = "^0.30.0"}
+langchain = "^0.2.0"
+langchain-openai = "^0.1.0"
+langgraph = "^0.1.0"
+chromadb = "^0.4.0"
+psycopg2-binary = "^2.9.9"
+sqlalchemy = "^2.0.0"
+python-dotenv = "^1.0.0"
+pydantic = "^2.0.0"
+pandas = "^2.0.0"
+openai = "^1.0.0"
+python-multipart = "^0.0.9"
+alembic = "^1.13.0"
+psycopg2 = "^2.9.11"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+black = "^24.0.0"
+ruff = "^0.3.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+dev = "uvicorn apps.api.main:app --reload --host 0.0.0.0 --port 8000"
+
