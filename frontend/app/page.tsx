@@ -75,43 +75,176 @@ export default function HomePage() {
   return (
     <div className="space-y-16">
       {/* Hero Section */}
-      <section className="text-center space-y-8">
-        <div className="space-y-4">
-          <div className="flex justify-center">
-            <img
-              src="/zaman.svg"
-              alt="Zaman AI Assistant"
-              className="h-16 sm:h-20 w-auto"
-            />
+      <section className="relative min-h-[80vh] flex items-center overflow-hidden">
+        {/* Background Elements */}
+        <div className="absolute inset-0 bg-gradient-to-br from-background via-muted/30 to-background"></div>
+
+        {/* Floating Elements */}
+        <div className="absolute top-20 left-10 w-32 h-20 bg-primary/10 rounded-2xl transform rotate-12 animate-float"></div>
+        <div className="absolute top-40 right-20 w-24 h-16 bg-accent/20 rounded-xl transform -rotate-12 animate-float-delayed"></div>
+        <div className="absolute bottom-32 left-1/4 w-20 h-20 bg-primary/5 rounded-full transform rotate-45 animate-rotate-slow"></div>
+
+        {/* Main Content */}
+        <div className="relative z-10 w-full">
+          <div className="container mx-auto px-4">
+            <div className="grid lg:grid-cols-2 gap-12 items-center">
+              {/* Left Side - Content */}
+              <div className="space-y-8">
+                <div className="space-y-6">
+                  <h1 className="text-5xl lg:text-7xl font-bold tracking-tight">
+                    <span className="block text-foreground">CONTROL YOUR</span>
+                    <span className="block gradient-text-animated">
+                      ISLAMIC FINANCE
+                    </span>
+                  </h1>
+                  <p className="text-xl lg:text-2xl text-muted-foreground max-w-lg">
+                    Bank without all the fees—save, invest, and grow your money
+                    the halal way.*
+                  </p>
+                </div>
+
+                <div className="flex flex-col sm:flex-row gap-4">
+                  <Button asChild size="lg" className="text-lg px-8 py-4">
+                    <Link href="/dashboard">Get Started</Link>
+                  </Button>
+                  <Button
+                    asChild
+                    variant="outline"
+                    size="lg"
+                    className="text-lg px-8 py-4"
+                  >
+                    <Link href="/chat">Try AI Chat</Link>
+                  </Button>
+                </div>
+
+                <div className="flex items-center gap-8 text-sm text-muted-foreground">
+                  <div className="flex items-center gap-2">
+                    <CheckCircle className="h-4 w-4 text-primary" />
+                    <span>Sharia Compliant</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <CheckCircle className="h-4 w-4 text-primary" />
+                    <span>AI-Powered</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <CheckCircle className="h-4 w-4 text-primary" />
+                    <span>Free to Use</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Right Side - 3D Elements */}
+              <div className="relative">
+                {/* Angled Cards */}
+                <div className="absolute top-0 left-0 transform rotate-12 z-20 animate-float">
+                  <div className="w-48 h-32 bg-gradient-to-br from-primary to-primary/80 rounded-2xl shadow-2xl p-4 flex flex-col justify-between card-3d">
+                    <div className="flex justify-between items-start">
+                      <div className="w-8 h-6 bg-white/20 rounded"></div>
+                      <DollarSign className="w-6 h-6 text-white" />
+                    </div>
+                    <div className="space-y-2">
+                      <div className="text-white text-xs">ZAMAN CARD</div>
+                      <div className="text-white text-sm font-mono">
+                        •••• •••• •••• 1234
+                      </div>
+                      <div className="text-white text-xs">Ahmed Hassan</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="absolute top-8 left-16 transform rotate-6 z-10 animate-float-delayed">
+                  <div className="w-44 h-28 bg-gradient-to-br from-accent to-accent/80 rounded-xl shadow-xl p-3 flex flex-col justify-between card-3d">
+                    <div className="flex justify-between items-start">
+                      <div className="w-6 h-4 bg-white/20 rounded"></div>
+                      <Star className="w-4 h-4 text-black" />
+                    </div>
+                    <div className="space-y-1">
+                      <div className="text-black text-xs font-bold">
+                        SAVINGS
+                      </div>
+                      <div className="text-black text-xs">Halal Investment</div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Phone Mockup */}
+                <div className="absolute top-32 right-8 transform -rotate-12 z-30 animate-scale-pulse">
+                  <div className="w-40 h-72 bg-gradient-to-b from-gray-900 to-gray-800 rounded-3xl shadow-2xl p-2 card-3d">
+                    <div className="w-full h-full bg-white rounded-2xl overflow-hidden">
+                      <div className="p-4 h-full flex flex-col">
+                        <div className="text-center mb-4">
+                          <div className="w-12 h-12 bg-primary rounded-full mx-auto mb-2 flex items-center justify-center">
+                            <Target className="w-6 h-6 text-white" />
+                          </div>
+                          <div className="text-sm font-semibold">
+                            Goal Progress
+                          </div>
+                        </div>
+
+                        {/* Circular Progress */}
+                        <div className="relative w-24 h-24 mx-auto mb-4">
+                          <div className="absolute inset-0 rounded-full border-4 border-gray-200"></div>
+                          <div className="absolute inset-0 rounded-full border-4 border-primary border-t-transparent transform rotate-45"></div>
+                          <div className="absolute inset-0 flex items-center justify-center">
+                            <span className="text-lg font-bold text-primary">
+                              73%
+                            </span>
+                          </div>
+                        </div>
+
+                        <div className="space-y-2 text-xs">
+                          <div className="flex justify-between">
+                            <span>Hajj Fund</span>
+                            <span className="font-semibold">$15,420</span>
+                          </div>
+                          <div className="flex justify-between">
+                            <span>Car Savings</span>
+                            <span className="font-semibold">$8,500</span>
+                          </div>
+                          <div className="flex justify-between">
+                            <span>Emergency</span>
+                            <span className="font-semibold">$2,000</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Floating Coins */}
+                <div className="absolute bottom-20 left-12 transform rotate-45 animate-rotate-slow">
+                  <div className="w-16 h-16 bg-gradient-to-br from-accent to-accent/80 rounded-full shadow-lg flex items-center justify-center">
+                    <DollarSign className="w-8 h-8 text-black" />
+                  </div>
+                </div>
+
+                <div className="absolute bottom-32 right-16 transform -rotate-12 animate-float">
+                  <div className="w-12 h-12 bg-gradient-to-br from-primary to-primary/80 rounded-full shadow-lg flex items-center justify-center">
+                    <TrendingUp className="w-6 h-6 text-white" />
+                  </div>
+                </div>
+
+                {/* Receipt Printer Effect */}
+                <div className="absolute bottom-0 right-0 transform rotate-6">
+                  <div className="w-32 h-16 bg-white rounded-lg shadow-lg flex items-center justify-center">
+                    <div className="w-24 h-1 bg-primary rounded"></div>
+                  </div>
+                  <div className="w-28 h-20 bg-gradient-to-r from-primary to-primary/60 transform -translate-y-4 rotate-3 rounded shadow-lg flex items-center justify-center">
+                    <div className="text-white text-xs font-mono text-center">
+                      <div>ZAMAN AI</div>
+                      <div>RECEIPT</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Your intelligent companion for Islamic banking, financial planning,
-            and Sharia-compliant investment guidance.
-          </p>
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Button asChild size="lg">
-            <Link href="/dashboard">Get Started</Link>
-          </Button>
-          <Button asChild variant="outline" size="lg">
-            <Link href="/chat">Try AI Chat</Link>
-          </Button>
-        </div>
-
-        <div className="grid gap-4 md:grid-cols-3 max-w-4xl mx-auto">
-          <div className="flex items-center space-x-2 justify-center">
-            <CheckCircle className="h-5 w-5 text-green-600" />
-            <span className="text-sm">Sharia Compliant</span>
-          </div>
-          <div className="flex items-center space-x-2 justify-center">
-            <CheckCircle className="h-5 w-5 text-green-600" />
-            <span className="text-sm">AI-Powered</span>
-          </div>
-          <div className="flex items-center space-x-2 justify-center">
-            <CheckCircle className="h-5 w-5 text-green-600" />
-            <span className="text-sm">Free to Use</span>
-          </div>
+        {/* Scroll Indicator */}
+        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center text-muted-foreground animate-bounce">
+          <span className="text-sm mb-2">SCROLL DOWN</span>
+          <div className="w-6 h-6 border-r-2 border-b-2 border-muted-foreground transform rotate-45"></div>
         </div>
       </section>
 
