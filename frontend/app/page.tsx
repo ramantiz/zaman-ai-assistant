@@ -96,26 +96,26 @@ export default function HomePage() {
                     <span className="block gradient-text-animated">
                       ISLAMIC FINANCE
                     </span>
-                  </h1>
+          </h1>
                   <p className="text-xl lg:text-2xl text-muted-foreground max-w-lg">
                     Bank without all the fees—save, invest, and grow your money
                     the halal way.*
-                  </p>
-                </div>
+          </p>
+        </div>
 
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Button asChild size="lg" className="text-lg px-8 py-4">
-                    <Link href="/dashboard">Get Started</Link>
-                  </Button>
+            <Link href="/dashboard">Get Started</Link>
+          </Button>
                   <Button
                     asChild
                     variant="outline"
                     size="lg"
                     className="text-lg px-8 py-4"
                   >
-                    <Link href="/chat">Try AI Chat</Link>
-                  </Button>
-                </div>
+            <Link href="/chat">Try AI Chat</Link>
+          </Button>
+        </div>
 
                 <div className="flex items-center gap-8 text-sm text-muted-foreground">
                   <div className="flex items-center gap-2">
@@ -236,8 +236,8 @@ export default function HomePage() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
+          </div>
+          </div>
           </div>
         </div>
 
