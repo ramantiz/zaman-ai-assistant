@@ -12,7 +12,9 @@ import {
   DollarSign,
   Users,
   CheckCircle,
+  Sparkles,
 } from "lucide-react";
+import { TypingAnimation } from "@/components/typing-animation";
 
 export const metadata: Metadata = {
   title: "Zaman AI Assistant - Islamic Banking Made Simple",
@@ -96,26 +98,30 @@ export default function HomePage() {
                     <span className="block gradient-text-animated">
                       ISLAMIC FINANCE
                     </span>
-          </h1>
+                  </h1>
                   <p className="text-xl lg:text-2xl text-muted-foreground max-w-lg">
                     Bank without all the fees—save, invest, and grow your money
-                    the halal way.*
-          </p>
-        </div>
+                    the halal way.
+                  </p>
+                </div>
 
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <Button asChild size="lg" className="text-lg px-8 py-4">
-            <Link href="/dashboard">Get Started</Link>
-          </Button>
+                  <Button
+                    asChild
+                    size="lg"
+                    className="bg-transparent text-black px-8 py-4 text-lg rounded-2xl border border-[#2D9A86] shadow-lg"
+                  >
+                    <Link href="/dashboard">Get Started</Link>
+                  </Button>
                   <Button
                     asChild
                     variant="outline"
                     size="lg"
-                    className="text-lg px-8 py-4"
+                    className="bg-[#EEFE6D] hover:bg-[#EEFE6D]/90 text-black px-8 py-4 text-lg rounded-2xl shadow-lg shadow-[#EEFE6D]/20 font-semibold"
                   >
-            <Link href="/chat">Try AI Chat</Link>
-          </Button>
-        </div>
+                    <Link href="/chat">Try AI Chat</Link>
+                  </Button>
+                </div>
 
                 <div className="flex items-center gap-8 text-sm text-muted-foreground">
                   <div className="flex items-center gap-2">
@@ -236,8 +242,8 @@ export default function HomePage() {
                     </div>
                   </div>
                 </div>
-          </div>
-          </div>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -290,6 +296,134 @@ export default function HomePage() {
               </Card>
             );
           })}
+        </div>
+      </section>
+
+      {/* AI Mentor Section */}
+      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#2D9A86]/5 via-background to-[#EEFE6D]/5 py-20 px-8 border border-[#2D9A86]/10">
+        {/* Background decorative elements */}
+        <div className="absolute top-0 left-0 w-64 h-64 bg-[#2D9A86]/5 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#EEFE6D]/10 rounded-full blur-3xl"></div>
+
+        <div className="relative z-10 container mx-auto">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Left Side - Content */}
+            <div className="space-y-6">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#2D9A86]/10 border border-[#2D9A86]/20">
+                <Sparkles className="w-4 h-4 text-[#2D9A86]" />
+                <span className="text-[#2D9A86] text-sm font-medium">
+                  Designed for Muslims
+                </span>
+              </div>
+
+              <h2 className="text-4xl lg:text-5xl font-bold text-foreground leading-tight">
+                Your AI Mentor for Financial Habits and Goals
+              </h2>
+
+              <p className="text-xl text-muted-foreground leading-relaxed">
+                Just tell Zaman what you dream of — and it builds your savings
+                roadmap for you.
+              </p>
+
+              <p className="text-base text-muted-foreground leading-relaxed">
+                Zaman understands your goals and turns them into smart,
+                Sharia-compliant financial plans.
+              </p>
+
+              <div className="pt-4">
+                <Button
+                  asChild
+                  size="lg"
+                  className="bg-[#EEFE6D] hover:bg-[#EEFE6D]/90 text-black px-8 py-6 text-lg rounded-2xl shadow-lg shadow-[#EEFE6D]/20 font-semibold"
+                >
+                  <Link href="/chat">Try Demo</Link>
+                </Button>
+              </div>
+            </div>
+
+            {/* Right Side - AI Prompt Box */}
+            <div className="relative">
+              {/* Main prompt card */}
+              <div className="bg-card rounded-3xl shadow-2xl overflow-hidden border border-border">
+                {/* Header */}
+                <div className="p-6 border-b border-border">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#2D9A86] to-[#2D9A86]/80 flex items-center justify-center flex-shrink-0">
+                      <Sparkles className="w-6 h-6 text-white" />
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="text-xl font-bold text-foreground mb-1">
+                        Zaman AI Assistant
+                      </h3>
+                      <p className="text-sm text-muted-foreground">
+                        Ask anything and get intelligent responses
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Input area with typing animation */}
+                <div className="p-6">
+                  <div className="bg-muted/50 rounded-2xl p-6 min-h-[140px] flex items-center border border-border/50">
+                    <TypingAnimation
+                      prompts={[
+                        "I want to start saving money...",
+                        "Help me buy a car in 2 years...",
+                        "I want to prepare for Umrah next spring...",
+                        "Create a budget for my wedding...",
+                        "How can I invest in halal stocks?",
+                      ]}
+                      className="text-base"
+                    />
+                  </div>
+
+                  <div className="mt-3 text-xs text-muted-foreground text-right">
+                    CTRL/CMD + Enter to send
+                  </div>
+                </div>
+
+                {/* Quick prompts */}
+                <div className="px-6 pb-6">
+                  <div className="mb-3">
+                    <span className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
+                      Quick Prompts
+                    </span>
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    <button className="px-4 py-2 text-sm bg-background border border-border rounded-xl hover:bg-muted/50 transition-colors text-foreground">
+                      Plan my savings
+                    </button>
+                    <button className="px-4 py-2 text-sm bg-background border border-border rounded-xl hover:bg-muted/50 transition-colors text-foreground">
+                      Budget advice
+                    </button>
+                    <button className="px-4 py-2 text-sm bg-background border border-border rounded-xl hover:bg-muted/50 transition-colors text-foreground">
+                      Halal investments
+                    </button>
+                  </div>
+                </div>
+
+                {/* Footer with status */}
+                <div className="px-6 py-4 bg-muted/30 border-t border-border flex items-center justify-between">
+                  <div className="flex items-center gap-2">
+                    <div className="w-2 h-2 bg-[#2D9A86] rounded-full animate-pulse"></div>
+                    <span className="text-xs font-medium text-[#2D9A86]">
+                      Sharia-Compliant Ready
+                    </span>
+                  </div>
+                  <Button
+                    size="sm"
+                    className="bg-[#2D9A86] hover:bg-[#2D9A86]/90 text-white rounded-xl"
+                  >
+                    Send →
+                  </Button>
+                </div>
+              </div>
+
+              {/* Floating accent elements */}
+              <div className="absolute -top-4 -right-4 w-24 h-24 bg-[#EEFE6D]/20 rounded-2xl rotate-12 blur-xl"></div>
+              <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-[#2D9A86]/10 rounded-2xl -rotate-12 blur-xl"></div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -362,7 +496,11 @@ export default function HomePage() {
         </div>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Button asChild size="lg">
+          <Button
+            asChild
+            size="lg"
+            className="bg-[#EEFE6D] hover:bg-[#EEFE6D]/90 text-black px-8 py-6 text-lg rounded-2xl shadow-lg shadow-[#EEFE6D]/20 font-semibold"
+          >
             <Link href="/dashboard">Start Your Journey</Link>
           </Button>
           <Button asChild variant="outline" size="lg">
